@@ -1,0 +1,2 @@
+## Overview
+MineCase is easy to configure. The basic configuration file is stored under the directory of each server. The configuration of each server shall be the same or the server would behave unpredictably. 
