@@ -52,10 +52,10 @@ The file named 'server.json' is used to config the information related to game.
 
 ## config.json
 'config.json' is used to store the basic configuration of server.
-`
+``` json
 {
   "persistenceOptions": {
     "connectionString": "mongodb://localhost:27017/minecase"
   }
 }
-`
+```
