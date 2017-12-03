@@ -3,6 +3,7 @@ MineCase is easy to configure. The basic configuration file is stored under the 
 
 ## server.json
 The file named 'server.json' is used to config the information related to game.
+`
     "motd": "A Minecase Server"
     "server-ip": "127.0.0.1"
     "server-port": 3388
@@ -47,3 +48,14 @@ The file named 'server.json' is used to config the information related to game.
     //op
     "white-list": false
     "op-permission-level": 4
+`
+
+## config.json
+'config.json' is used to store the basic configuration of server.
+`
+{
+  "persistenceOptions": {
+    "connectionString": "mongodb://localhost:27017/minecase"
+  }
+}
+`
